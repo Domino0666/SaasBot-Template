@@ -6,7 +6,7 @@ Każdy użytkownik, który kupi instancję sklepu przez główny bot SaaSBot, ot
 
 ---
 
-## 🧠 Co to jest ten bot?
+## 🧠 Czym jest ten bot?
 
 Ten projekt to:
 
